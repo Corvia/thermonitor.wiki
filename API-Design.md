@@ -194,7 +194,7 @@ Arguments:
 `limit` -- [Optional] The maximum number of elements to include in the result set. If omitted, all elements will be included.  
 `skip` -- [Optional] The number of elements to skip in the result set. If omitted, the first available elements will be included.  
 `start_date` -- [Optional] If specified, only data reported after this value (inclusive) will be included in the result set. Dates _must_ be specified in the ISO 8601 format, e.g., `2015-11-05T20:12:33.140Z`.  
-`end_date` -- [Optional] If specified, only data reported before this value (inclusive will be included in the result set. Dates _must_ be specified in the ISO 8601 format, e.g., `2015-11-05T20:12:33.140Z`.  
+`end_date` -- [Optional] If specified, only data reported before this value (inclusive) will be included in the result set. Dates _must_ be specified in the ISO 8601 format, e.g., `2015-11-05T20:12:33.140Z`.  
 `min_value` -- [Optional] If specified, only values greater than this value (inclusive) will be included in the result set.  
 `max_value` -- [Optional] If specified, only values less than this value (inclusive) will be included in the result set.
 
