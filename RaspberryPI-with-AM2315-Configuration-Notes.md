@@ -43,3 +43,5 @@ network={
         proto=WPA2
 
 }
+
+Change password from default
